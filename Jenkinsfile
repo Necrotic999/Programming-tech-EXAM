@@ -12,7 +12,7 @@ pipeline {
 
   environment {
     IMAGE_NAME = 'necrotic999/fop-tax-app'
-    DOCKERHUB  = credentials('dockerhub')
+    DOCKERHUB  = credentials('dockerhub-creds')
   }
 
   stages {
